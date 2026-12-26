@@ -18,9 +18,35 @@
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?logo=springboot&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-499848)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
+![psycopg](https://img.shields.io/badge/psycopg-2F6792)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?logo=pydantic&logoColor=white)
+![httpx](https://img.shields.io/badge/httpx-20232A)
+![structlog](https://img.shields.io/badge/structlog-3F51B5)
+![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white)
+![Ruff](https://img.shields.io/badge/Ruff-261230?logo=ruff&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-087EA4?logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?logo=reactrouter&logoColor=white)
+![TanStack Query](https://img.shields.io/badge/TanStack_Query-FF4154?logo=reactquery&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-5A29E4?logo=axios&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?logo=vitest&logoColor=white)
+![Testing Library](https://img.shields.io/badge/Testing_Library-E33332?logo=testinglibrary&logoColor=white)
+![oxlint](https://img.shields.io/badge/oxlint-111827?logo=oxc&logoColor=white)
+![Prettier](https://img.shields.io/badge/Prettier-1A2B34?logo=prettier&logoColor=white)
 
 **Data**
 
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-FF4438?logo=redis&logoColor=white)
 ![Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
@@ -30,23 +56,27 @@
 ![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?logo=langchain&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?logo=qdrant&logoColor=white)
+![CLOVA OCR](https://img.shields.io/badge/CLOVA_OCR-03C75A?logo=naver&logoColor=white)
 
 **Infra**
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)
 
 ## 🚧 지금 만들고 있는 것
 
 **KORUS**: KOLAS 문서를 근거로 답하는 RAG 챗봇 (팀 프로젝트)
 
-- [backend](https://github.com/korus-org/korus-backend): FastAPI 기본 환경, CI, Prometheus·Grafana 모니터링과 디스코드 장애 알림
+- [backend](https://github.com/korus-org/korus-backend): FastAPI, PostgreSQL(pgvector), SQLAlchemy, CLOVA OCR, structlog, CORS, CI, Prometheus·Grafana(postgres-exporter 포함)와 디스코드 장애 알림
 - [infra](https://github.com/korus-org/korus-infra): Terraform으로 AWS 네트워크, 보안 그룹, RDS 구성
-- [frontend](https://github.com/korus-org/korus-frontend): React·TypeScript 기본 환경
+- [frontend](https://github.com/korus-org/korus-frontend): React 19, TypeScript, Vite, Tailwind CSS, React Router, TanStack Query, Axios 기본 환경 (Vercel 배포)
 
 **[code_review_bot](https://github.com/dirak4545/code_review_bot)**: 정적 분석과 LLM을 결합하는 PR 리뷰 봇 (Kotlin, Spring Boot 멀티 모듈)
 
